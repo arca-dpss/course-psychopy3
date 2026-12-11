@@ -27,10 +27,10 @@ A questo [link](Prepararsiperilcorso.md) troverete le istruzioni per essere pron
 
 | Giorno | Orario | Aula |
 | :--- | :--- | :--- |
-| Lunedì 04 Maggio | 13:00-17:00 | ARCA |
-| Martedì 05 Maggio | 13:00-17:00 | ARCA |
-| Mercoledì 06 Maggio | 13:00-17:00 | ARCA |
-| Giovedi 07 Maggio | 13:00-17:00 | ARCA |
-| Venerdi 08 Maggio | 13:00-17:00 | ARCA |
+| Lunedì 14 Dicembre | 13:00-17:00 | ARCA |
+| Martedì 15 Dicembre | 12:00-16:00 | ARCA |
+| Mercoledì 16 Dicembre | 13:00-17:00 | ARCA |
+| Giovedì 17 Dicembre | 12:00-16:00 | ARCA |
+| Venerdì 18 Dicembre | 13:00-17:00 | ARCA |
 
 
