@@ -13,7 +13,7 @@
 - [Codici](material/snippet.txt)
 - [material](material/StroopFeedback.zip)
 - [Bonus](https://github.com/Merluin/Data_analysis_template)
-- [Script](material/Stroop.R)
+- [Script](material/stroop_day5.R)
 - [Links](links.md)
 
 
