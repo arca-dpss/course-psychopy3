@@ -1,0 +1,355 @@
+0.7842 	ERROR 	Plugin `psychopy-cedrus` entry point requires module `psychopy_cedrus`, but it cannot be imported.
+5.4857 	DEBUG 	Fullscreen settings ignored as running in pilot mode.
+5.4861 	INFO 	Loaded monitor calibration from ['2025_07_26 07:57']
+5.6232 	INFO 	Using renderer 'Apple M4 Pro' for graphics
+5.6232 	INFO 	OpenGL version supported by driver is 2..
+5.6426 	EXP 	Created window1 = Window(allowGUI=True, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x177c50e90>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x177c50d50>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([-1, -1, -1]), colorSpace='rgb', depthBits=8, fullscr=False, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x70220fbc90>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(560.0), np.float64(240.0)], screen=0, size=array([800, 600]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=False, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+5.6427 	EXP 	window1: backgroundImage = ''
+5.6427 	EXP 	window1: backgroundFit = 'none'
+5.6506 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6552 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6598 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6644 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6690 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6735 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6783 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6830 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6875 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6919 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.6965 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7011 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7057 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7103 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7147 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7192 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7236 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7280 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7325 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7371 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7415 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7416 	DEBUG 	Uploading Texture Font fontname to graphics card
+5.7436 	DEBUG 	Upload of Texture Font fontname complete
+5.7496 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7542 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7588 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+5.7589 	DEBUG 	Uploading Texture Font fontname to graphics card
+5.7605 	DEBUG 	Upload of Texture Font fontname complete
+5.7608 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+5.7608 	EXP 	window1: recordFrameIntervals = False
+5.9274 	EXP 	window1: recordFrameIntervals = True
+7.5940 	EXP 	window1: recordFrameIntervals = False
+7.5941 	EXP 	Screen (0) actual frame rate measured at 59.99Hz
+7.6002 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6048 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6094 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6140 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6187 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6235 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6280 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6326 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6374 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6421 	DEBUG 	TextBox2 loaded 1 chars with 0 blanks and 1 valid
+7.6421 	DEBUG 	Uploading Texture Font fontname to graphics card
+7.6438 	DEBUG 	Upload of Texture Font fontname complete
+7.6597 	WARNING 	launchHubServer: If using the iohub mouse or eyetracker devices, fullScr should be True.
+9.1464 	INFO 	keyboard.Keyboard is using iohub backend.
+9.1464 	EXP 	stroop: status = STARTED
+9.1831 	EXP 	Created istr_practice_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.06), italic=False, languageStyle='LTR', name='istr_practice_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+9.1835 	EXP 	Created practice_trial_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='practice_trial_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+9.1837 	EXP 	Created feedback_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='feedback_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+9.1864 	EXP 	Created istr_exp_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.06), italic=False, languageStyle='LTR', name='istr_exp_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+9.1867 	EXP 	Created eng_trial_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='eng_trial_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+9.1870 	EXP 	Created iti_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='iti_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+9.1872 	EXP 	Created ita_trial_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=0.1, italic=False, languageStyle='LTR', name='ita_trial_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+9.1875 	EXP 	Created iti_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='iti_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1)
+9.1901 	EXP 	Created break_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='break_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Pausa\n\nPremi “space” per continuare', units='height', win=Window(...), wrapWidth=1)
+9.1920 	EXP 	Created thanks_txt = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=0.0, draggable=False, flipHoriz=False, flipVert=False, font='Open Sans', fontFiles=[], height=np.float64(0.1), italic=False, languageStyle='LTR', name='thanks_txt', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1)
+0.0353 	INFO 	Keyboard events cleared
+0.0351 	EXP 	istr_practice_txt: autoDraw = True
+20.0319 	DATA 	Keypress: right
+20.0381 	EXP 	Device response: <KeyPress from None: t=20.00733237498207, value=right, duration=None>
+20.0696 	EXP 	Device response: <KeyPress from None: t=20.00733237498207, value=right, duration=0.05064162501366809>
+22.0364 	DATA 	Keypress: right
+22.0382 	EXP 	Device response: <KeyPress from None: t=22.032204624963924, value=right, duration=None>
+22.2198 	EXP 	Device response: <KeyPress from None: t=22.032204624963924, value=right, duration=0.17592325003352016>
+22.7963 	DATA 	Keypress: space
+22.8030 	EXP 	Device response: <KeyPress from None: t=22.79454166663345, value=space, duration=None>
+22.8052 	DEBUG 	Read excel file with openpyxl: conditions.xlsx
+22.8053 	EXP 	Imported conditions.xlsx as conditions, 6 conditions, 5 params
+22.8059 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'word': 'blue', 'parola': 'blu', 'letterColor': 'blue', 'corrAns': 'right', 'congruent': 1, 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+22.8190 	INFO 	Keyboard events cleared
+22.8188 	EXP 	istr_practice_txt: autoDraw = False
+22.8188 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+22.8188 	EXP 	practice_trial_txt: height = np.float64(0.1)
+22.8188 	EXP 	practice_trial_txt: height = np.float64(0.1)
+22.8188 	EXP 	practice_trial_txt: height = np.float64(0.1)
+22.8188 	EXP 	practice_trial_txt: text = 'blu'
+22.8188 	EXP 	practice_trial_txt: autoDraw = True
+22.8864 	EXP 	Device response: <KeyPress from None: t=22.79454166663345, value=space, duration=0.08834891667356715>
+24.9663 	DATA 	Keypress: right
+24.9698 	EXP 	Device response: <KeyPress from None: t=24.96444212499773, value=right, duration=None>
+24.9854 	EXP 	practice_trial_txt: autoDraw = False
+24.9854 	EXP 	feedback_txt: height = np.float64(0.1)
+24.9854 	EXP 	feedback_txt: height = np.float64(0.1)
+24.9854 	EXP 	feedback_txt: height = np.float64(0.1)
+24.9854 	EXP 	feedback_txt: text = 'Correct! RT=2.146'
+24.9854 	EXP 	feedback_txt: autoDraw = True
+25.2532 	EXP 	Device response: <KeyPress from None: t=24.96444212499773, value=right, duration=0.27657029166584834>
+25.9694 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'word': 'green', 'parola': 'verde', 'letterColor': 'blue', 'corrAns': 'right', 'congruent': 0, 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+25.9856 	INFO 	Keyboard events cleared
+25.9854 	EXP 	feedback_txt: autoDraw = False
+25.9854 	EXP 	feedback_txt: autoDraw = False
+25.9854 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+25.9854 	EXP 	practice_trial_txt: height = np.float64(0.1)
+25.9854 	EXP 	practice_trial_txt: height = np.float64(0.1)
+25.9854 	EXP 	practice_trial_txt: height = np.float64(0.1)
+25.9854 	EXP 	practice_trial_txt: text = 'verde'
+25.9854 	EXP 	practice_trial_txt: autoDraw = True
+26.8299 	DATA 	Keypress: right
+26.8364 	EXP 	Device response: <KeyPress from None: t=26.82800354162464, value=right, duration=None>
+26.8521 	EXP 	practice_trial_txt: autoDraw = False
+26.8521 	EXP 	feedback_txt: height = np.float64(0.1)
+26.8521 	EXP 	feedback_txt: height = np.float64(0.1)
+26.8521 	EXP 	feedback_txt: height = np.float64(0.1)
+26.8521 	EXP 	feedback_txt: text = 'Correct! RT=0.843'
+26.8521 	EXP 	feedback_txt: autoDraw = True
+26.9362 	EXP 	Device response: <KeyPress from None: t=26.82800354162464, value=right, duration=0.10483395837945864>
+27.8361 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'word': 'green', 'parola': 'verde', 'letterColor': 'green', 'corrAns': 'down', 'congruent': 1, 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+27.8523 	INFO 	Keyboard events cleared
+27.8521 	EXP 	feedback_txt: autoDraw = False
+27.8521 	EXP 	feedback_txt: autoDraw = False
+27.8521 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+27.8521 	EXP 	practice_trial_txt: text = 'verde'
+27.8521 	EXP 	practice_trial_txt: autoDraw = True
+28.4801 	DATA 	Keypress: right
+28.4866 	EXP 	Device response: <KeyPress from None: t=28.47819891665131, value=right, duration=None>
+28.5021 	EXP 	practice_trial_txt: autoDraw = False
+28.5021 	EXP 	feedback_txt: height = np.float64(0.1)
+28.5021 	EXP 	feedback_txt: height = np.float64(0.1)
+28.5021 	EXP 	feedback_txt: height = np.float64(0.1)
+28.5021 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+28.5021 	EXP 	feedback_txt: autoDraw = True
+28.5864 	EXP 	Device response: <KeyPress from None: t=28.47819891665131, value=right, duration=0.10729679168434814>
+29.4860 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'word': 'red', 'parola': 'rosso', 'letterColor': 'red', 'corrAns': 'left', 'congruent': 1, 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+29.5023 	INFO 	Keyboard events cleared
+29.5021 	EXP 	feedback_txt: autoDraw = False
+29.5021 	EXP 	feedback_txt: autoDraw = False
+29.5021 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+29.5021 	EXP 	practice_trial_txt: height = np.float64(0.1)
+29.5021 	EXP 	practice_trial_txt: height = np.float64(0.1)
+29.5021 	EXP 	practice_trial_txt: height = np.float64(0.1)
+29.5021 	EXP 	practice_trial_txt: text = 'rosso'
+29.5021 	EXP 	practice_trial_txt: autoDraw = True
+30.3977 	DATA 	Keypress: right
+30.4031 	EXP 	Device response: <KeyPress from None: t=30.39577458333224, value=right, duration=None>
+30.4187 	EXP 	practice_trial_txt: autoDraw = False
+30.4187 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+30.4187 	EXP 	feedback_txt: autoDraw = True
+30.5364 	EXP 	Device response: <KeyPress from None: t=30.39577458333224, value=right, duration=0.14015391666907817>
+31.4027 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'word': 'blue', 'parola': 'blu', 'letterColor': 'red', 'corrAns': 'left', 'congruent': 0, 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+31.4190 	INFO 	Keyboard events cleared
+31.4188 	EXP 	feedback_txt: autoDraw = False
+31.4188 	EXP 	feedback_txt: autoDraw = False
+31.4188 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+31.4188 	EXP 	practice_trial_txt: height = np.float64(0.1)
+31.4188 	EXP 	practice_trial_txt: height = np.float64(0.1)
+31.4188 	EXP 	practice_trial_txt: height = np.float64(0.1)
+31.4188 	EXP 	practice_trial_txt: text = 'blu'
+31.4188 	EXP 	practice_trial_txt: autoDraw = True
+31.8842 	DATA 	Keypress: right
+31.8865 	EXP 	Device response: <KeyPress from None: t=31.882272958289832, value=right, duration=None>
+31.9021 	EXP 	practice_trial_txt: autoDraw = False
+31.9021 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+31.9021 	EXP 	feedback_txt: autoDraw = True
+31.9699 	EXP 	Device response: <KeyPress from None: t=31.882272958289832, value=right, duration=0.08481416670838371>
+32.8862 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'word': 'red', 'parola': 'rosso', 'letterColor': 'green', 'corrAns': 'down', 'congruent': 0, 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+32.9026 	INFO 	Keyboard events cleared
+32.9023 	EXP 	feedback_txt: autoDraw = False
+32.9023 	EXP 	feedback_txt: autoDraw = False
+32.9023 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+32.9023 	EXP 	practice_trial_txt: height = np.float64(0.1)
+32.9023 	EXP 	practice_trial_txt: height = np.float64(0.1)
+32.9023 	EXP 	practice_trial_txt: height = np.float64(0.1)
+32.9023 	EXP 	practice_trial_txt: text = 'rosso'
+32.9023 	EXP 	practice_trial_txt: autoDraw = True
+33.4084 	DATA 	Keypress: right
+33.4198 	EXP 	Device response: <KeyPress from None: t=33.40663533331826, value=right, duration=None>
+33.4355 	EXP 	practice_trial_txt: autoDraw = False
+33.4355 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+33.4355 	EXP 	feedback_txt: autoDraw = True
+33.5530 	EXP 	Device response: <KeyPress from None: t=33.40663533331826, value=right, duration=0.1377293749828823>
+34.4195 	EXP 	New trial (rep=1, index=0): <Trial 6 (0 in rep 1) data={'word': 'blue', 'parola': 'blu', 'letterColor': 'blue', 'corrAns': 'right', 'congruent': 1, 'thisN': 6, 'thisTrialN': 0, 'thisRepN': 1}>
+34.4356 	INFO 	Keyboard events cleared
+34.4355 	EXP 	feedback_txt: autoDraw = False
+34.4355 	EXP 	feedback_txt: autoDraw = False
+34.4355 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+34.4355 	EXP 	practice_trial_txt: height = np.float64(0.1)
+34.4355 	EXP 	practice_trial_txt: height = np.float64(0.1)
+34.4355 	EXP 	practice_trial_txt: height = np.float64(0.1)
+34.4355 	EXP 	practice_trial_txt: text = 'blu'
+34.4355 	EXP 	practice_trial_txt: autoDraw = True
+35.4365 	EXP 	Device response: <KeyPress from None: t=35.43557520833565, value=right, duration=None>
+35.4412 	DATA 	Keypress: right
+35.4523 	EXP 	practice_trial_txt: autoDraw = False
+35.4523 	EXP 	feedback_txt: height = np.float64(0.1)
+35.4523 	EXP 	feedback_txt: height = np.float64(0.1)
+35.4523 	EXP 	feedback_txt: height = np.float64(0.1)
+35.4523 	EXP 	feedback_txt: text = 'Correct! RT=1.000'
+35.4523 	EXP 	feedback_txt: autoDraw = True
+35.5366 	EXP 	Device response: <KeyPress from None: t=35.43557520833565, value=right, duration=0.08834429166745394>
+36.4361 	EXP 	New trial (rep=1, index=1): <Trial 7 (1 in rep 1) data={'word': 'green', 'parola': 'verde', 'letterColor': 'green', 'corrAns': 'down', 'congruent': 1, 'thisN': 7, 'thisTrialN': 1, 'thisRepN': 1}>
+36.4523 	INFO 	Keyboard events cleared
+36.4522 	EXP 	feedback_txt: autoDraw = False
+36.4522 	EXP 	feedback_txt: autoDraw = False
+36.4522 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+36.4522 	EXP 	practice_trial_txt: height = np.float64(0.1)
+36.4522 	EXP 	practice_trial_txt: height = np.float64(0.1)
+36.4522 	EXP 	practice_trial_txt: height = np.float64(0.1)
+36.4522 	EXP 	practice_trial_txt: text = 'verde'
+36.4522 	EXP 	practice_trial_txt: autoDraw = True
+36.9088 	DATA 	Keypress: right
+36.9198 	EXP 	Device response: <KeyPress from None: t=36.90700712497346, value=right, duration=None>
+36.9355 	EXP 	practice_trial_txt: autoDraw = False
+36.9355 	EXP 	feedback_txt: height = np.float64(0.1)
+36.9355 	EXP 	feedback_txt: height = np.float64(0.1)
+36.9355 	EXP 	feedback_txt: height = np.float64(0.1)
+36.9355 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+36.9355 	EXP 	feedback_txt: autoDraw = True
+37.0030 	EXP 	Device response: <KeyPress from None: t=36.90700712497346, value=right, duration=0.09525162499630824>
+37.9195 	EXP 	New trial (rep=1, index=2): <Trial 8 (2 in rep 1) data={'word': 'green', 'parola': 'verde', 'letterColor': 'blue', 'corrAns': 'right', 'congruent': 0, 'thisN': 8, 'thisTrialN': 2, 'thisRepN': 1}>
+37.9357 	INFO 	Keyboard events cleared
+37.9355 	EXP 	feedback_txt: autoDraw = False
+37.9355 	EXP 	feedback_txt: autoDraw = False
+37.9355 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+37.9355 	EXP 	practice_trial_txt: text = 'verde'
+37.9355 	EXP 	practice_trial_txt: autoDraw = True
+38.2108 	DATA 	Keypress: right
+38.2198 	EXP 	Device response: <KeyPress from None: t=38.20904524996877, value=right, duration=None>
+38.2355 	EXP 	practice_trial_txt: autoDraw = False
+38.2355 	EXP 	feedback_txt: height = np.float64(0.1)
+38.2355 	EXP 	feedback_txt: height = np.float64(0.1)
+38.2355 	EXP 	feedback_txt: height = np.float64(0.1)
+38.2355 	EXP 	feedback_txt: text = 'Correct! RT=0.274'
+38.2355 	EXP 	feedback_txt: autoDraw = True
+38.3196 	EXP 	Device response: <KeyPress from None: t=38.20904524996877, value=right, duration=0.10111679165856913>
+39.2195 	EXP 	New trial (rep=1, index=3): <Trial 9 (3 in rep 1) data={'word': 'blue', 'parola': 'blu', 'letterColor': 'red', 'corrAns': 'left', 'congruent': 0, 'thisN': 9, 'thisTrialN': 3, 'thisRepN': 1}>
+39.2357 	INFO 	Keyboard events cleared
+39.2355 	EXP 	feedback_txt: autoDraw = False
+39.2355 	EXP 	feedback_txt: autoDraw = False
+39.2355 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+39.2355 	EXP 	practice_trial_txt: height = np.float64(0.1)
+39.2355 	EXP 	practice_trial_txt: height = np.float64(0.1)
+39.2355 	EXP 	practice_trial_txt: height = np.float64(0.1)
+39.2355 	EXP 	practice_trial_txt: text = 'blu'
+39.2355 	EXP 	practice_trial_txt: autoDraw = True
+40.2851 	DATA 	Keypress: right
+40.2867 	EXP 	Device response: <KeyPress from None: t=40.28324637498008, value=right, duration=None>
+40.3022 	EXP 	practice_trial_txt: autoDraw = False
+40.3022 	EXP 	feedback_txt: height = np.float64(0.1)
+40.3022 	EXP 	feedback_txt: height = np.float64(0.1)
+40.3022 	EXP 	feedback_txt: height = np.float64(0.1)
+40.3022 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+40.3022 	EXP 	feedback_txt: autoDraw = True
+40.4197 	EXP 	Device response: <KeyPress from None: t=40.28324637498008, value=right, duration=0.12821391667239368>
+41.2861 	EXP 	New trial (rep=1, index=4): <Trial 10 (4 in rep 1) data={'word': 'red', 'parola': 'rosso', 'letterColor': 'red', 'corrAns': 'left', 'congruent': 1, 'thisN': 10, 'thisTrialN': 4, 'thisRepN': 1}>
+41.3023 	INFO 	Keyboard events cleared
+41.3021 	EXP 	feedback_txt: autoDraw = False
+41.3021 	EXP 	feedback_txt: autoDraw = False
+41.3021 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+41.3021 	EXP 	practice_trial_txt: height = np.float64(0.1)
+41.3021 	EXP 	practice_trial_txt: height = np.float64(0.1)
+41.3021 	EXP 	practice_trial_txt: height = np.float64(0.1)
+41.3021 	EXP 	practice_trial_txt: text = 'rosso'
+41.3021 	EXP 	practice_trial_txt: autoDraw = True
+41.7502 	DATA 	Keypress: right
+41.7530 	EXP 	Device response: <KeyPress from None: t=41.74833758332534, value=right, duration=None>
+41.7689 	EXP 	practice_trial_txt: autoDraw = False
+41.7689 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+41.7689 	EXP 	feedback_txt: autoDraw = True
+41.8863 	EXP 	Device response: <KeyPress from None: t=41.74833758332534, value=right, duration=0.1247819583513774>
+42.7528 	EXP 	New trial (rep=1, index=5): <Trial 11 (5 in rep 1) data={'word': 'red', 'parola': 'rosso', 'letterColor': 'green', 'corrAns': 'down', 'congruent': 0, 'thisN': 11, 'thisTrialN': 5, 'thisRepN': 1}>
+42.7690 	INFO 	Keyboard events cleared
+42.7688 	EXP 	feedback_txt: autoDraw = False
+42.7688 	EXP 	feedback_txt: autoDraw = False
+42.7688 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+42.7688 	EXP 	practice_trial_txt: text = 'rosso'
+42.7688 	EXP 	practice_trial_txt: autoDraw = True
+42.9435 	DATA 	Keypress: right
+42.9533 	EXP 	Device response: <KeyPress from None: t=42.94157366664149, value=right, duration=None>
+42.9688 	EXP 	practice_trial_txt: autoDraw = False
+42.9688 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+42.9688 	EXP 	feedback_txt: autoDraw = True
+43.0697 	EXP 	Device response: <KeyPress from None: t=42.94157366664149, value=right, duration=0.11485954170348123>
+43.9528 	EXP 	New trial (rep=2, index=0): <Trial 12 (0 in rep 2) data={'word': 'blue', 'parola': 'blu', 'letterColor': 'red', 'corrAns': 'left', 'congruent': 0, 'thisN': 12, 'thisTrialN': 0, 'thisRepN': 2}>
+43.9690 	INFO 	Keyboard events cleared
+43.9688 	EXP 	feedback_txt: autoDraw = False
+43.9688 	EXP 	feedback_txt: autoDraw = False
+43.9688 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+43.9688 	EXP 	practice_trial_txt: height = np.float64(0.1)
+43.9688 	EXP 	practice_trial_txt: height = np.float64(0.1)
+43.9688 	EXP 	practice_trial_txt: height = np.float64(0.1)
+43.9688 	EXP 	practice_trial_txt: text = 'blu'
+43.9688 	EXP 	practice_trial_txt: autoDraw = True
+46.3474 	DATA 	Keypress: right
+46.3532 	EXP 	Device response: <KeyPress from None: t=46.34555087500485, value=right, duration=None>
+46.3688 	EXP 	practice_trial_txt: autoDraw = False
+46.3688 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+46.3688 	EXP 	feedback_txt: autoDraw = True
+46.4364 	EXP 	Device response: <KeyPress from None: t=46.34555087500485, value=right, duration=0.08360945829190314>
+47.3528 	EXP 	New trial (rep=2, index=1): <Trial 13 (1 in rep 2) data={'word': 'red', 'parola': 'rosso', 'letterColor': 'green', 'corrAns': 'down', 'congruent': 0, 'thisN': 13, 'thisTrialN': 1, 'thisRepN': 2}>
+47.3689 	INFO 	Keyboard events cleared
+47.3688 	EXP 	feedback_txt: autoDraw = False
+47.3688 	EXP 	feedback_txt: autoDraw = False
+47.3688 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: green, alpha=1.0>
+47.3688 	EXP 	practice_trial_txt: height = np.float64(0.1)
+47.3688 	EXP 	practice_trial_txt: height = np.float64(0.1)
+47.3688 	EXP 	practice_trial_txt: height = np.float64(0.1)
+47.3688 	EXP 	practice_trial_txt: text = 'rosso'
+47.3688 	EXP 	practice_trial_txt: autoDraw = True
+52.1867 	EXP 	Device response: <KeyPress from None: t=52.18549329164671, value=right, duration=None>
+52.1912 	DATA 	Keypress: right
+52.2023 	EXP 	practice_trial_txt: autoDraw = False
+52.2023 	EXP 	feedback_txt: text = 'Oops! That was wrong'
+52.2023 	EXP 	feedback_txt: autoDraw = True
+52.2699 	EXP 	Device response: <KeyPress from None: t=52.18549329164671, value=right, duration=0.07771262503229082>
+53.1863 	EXP 	New trial (rep=2, index=2): <Trial 14 (2 in rep 2) data={'word': 'blue', 'parola': 'blu', 'letterColor': 'blue', 'corrAns': 'right', 'congruent': 1, 'thisN': 14, 'thisTrialN': 2, 'thisRepN': 2}>
+53.2026 	INFO 	Keyboard events cleared
+53.2023 	EXP 	feedback_txt: autoDraw = False
+53.2023 	EXP 	feedback_txt: autoDraw = False
+53.2023 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: blue, alpha=1.0>
+53.2023 	EXP 	practice_trial_txt: height = np.float64(0.1)
+53.2023 	EXP 	practice_trial_txt: height = np.float64(0.1)
+53.2023 	EXP 	practice_trial_txt: height = np.float64(0.1)
+53.2023 	EXP 	practice_trial_txt: text = 'blu'
+53.2023 	EXP 	practice_trial_txt: autoDraw = True
+55.1932 	DATA 	Keypress: right
+55.2035 	EXP 	Device response: <KeyPress from None: t=55.19108037499245, value=right, duration=None>
+55.2190 	EXP 	practice_trial_txt: autoDraw = False
+55.2190 	EXP 	feedback_txt: height = np.float64(0.1)
+55.2190 	EXP 	feedback_txt: height = np.float64(0.1)
+55.2190 	EXP 	feedback_txt: height = np.float64(0.1)
+55.2190 	EXP 	feedback_txt: text = 'Correct! RT=1.989'
+55.2190 	EXP 	feedback_txt: autoDraw = True
+55.3032 	EXP 	Device response: <KeyPress from None: t=55.19108037499245, value=right, duration=0.10310983331874013>
+56.0985 	DATA 	Keypress: right
+56.1032 	EXP 	Device response: <KeyPress from None: t=56.09661112498725, value=right, duration=None>
+56.2035 	EXP 	Device response: <KeyPress from None: t=56.09661112498725, value=right, duration=0.09524404164403677>
+56.2035 	EXP 	New trial (rep=2, index=3): <Trial 15 (3 in rep 2) data={'word': 'red', 'parola': 'rosso', 'letterColor': 'red', 'corrAns': 'left', 'congruent': 1, 'thisN': 15, 'thisTrialN': 3, 'thisRepN': 2}>
+56.2192 	INFO 	Keyboard events cleared
+56.2190 	EXP 	feedback_txt: autoDraw = False
+56.2190 	EXP 	feedback_txt: autoDraw = False
+56.2190 	EXP 	practice_trial_txt: foreColor = <psychopy.colors.Color: red, alpha=1.0>
+56.2190 	EXP 	practice_trial_txt: height = np.float64(0.1)
+56.2190 	EXP 	practice_trial_txt: height = np.float64(0.1)
+56.2190 	EXP 	practice_trial_txt: height = np.float64(0.1)
+56.2190 	EXP 	practice_trial_txt: text = 'rosso'
+56.2190 	EXP 	practice_trial_txt: autoDraw = True
+80.0256 	DATA 	Keypress: escape
+80.0368 	EXP 	Device response: <KeyPress from None: t=80.02406370831886, value=escape, duration=None>
+80.0864 	EXP 	Device response: <KeyPress from None: t=80.02406370831886, value=escape, duration=0.05062466667732224>
+80.0865 	EXP 	stroop: status = STOPPED
+80.1024 	EXP 	practice_trial_txt: autoDraw = False
+80.1028 	EXP 	stroop: status = STOPPED
+80.1050 	INFO 	saved data to '/Users/thomasquettier/Library/Mobile Documents/com~apple~CloudDocs/01.WORK/03.RESOURCES/01.GITHUB/Arcapy/material/archive/stroop_bilingual/data/PT_1_1.csv'
+80.1053 	INFO 	saved data to /Users/thomasquettier/Library/Mobile Documents/com~apple~CloudDocs/01.WORK/03.RESOURCES/01.GITHUB/Arcapy/material/archive/stroop_bilingual/data/PT_1_1.psydat
+80.2949 	DEBUG 	Saving data for stroop ExperimentHandler
