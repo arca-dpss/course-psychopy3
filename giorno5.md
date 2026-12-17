@@ -18,6 +18,6 @@
 
 
 ## Valutazione
-- [compito](material/stroop.zip)
+- [compito](material/stroop_evaluation.zip)
 
 Tornare all'[index](index.md)
