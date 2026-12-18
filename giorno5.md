@@ -11,7 +11,7 @@
 
 - [Slides](https://docs.google.com/presentation/d/1t6aIbt2Zr2FkTwUNXh45odyE8RiJjLbgCp52ZEJ13yk/edit#slide=id.g1028bbd5426_0_10) diapo.
 - [Codici](material/snippet.txt)
-- [material](material/StroopFeedback.zip)
+- [material](material/stroop_day5.zip)
 - [Bonus](https://github.com/Merluin/Data_analysis_template)
 - [Script](material/stroop_day5.R)
 - [Links](links.md)
